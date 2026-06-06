@@ -112,15 +112,6 @@ Business directory and benefits platform.
 
 ---
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Francisdotpy&show_icons=true" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Francisdotpy&layout=compact" />
-</p>
-
----
-
 ## 🎯 Current Learning Goals
 
 - Software Architecture
